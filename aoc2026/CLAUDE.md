@@ -18,7 +18,6 @@ This repo is my path to learning Rust through Advent of Code 2026. I am a beginn
 - Use the puzzle examples first. Only then run my real input.
 
 ## Project layout
-
 - `src/main.rs` calls the current day's `run()`. The day is hardcoded, for example `day2::run();`.
 - `src/dayN.rs` holds one day, with `pub fn run()`. It is declared in `main.rs` with `mod dayN;`.
 - Run with `cargo run` from this folder.
